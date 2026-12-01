@@ -95,7 +95,7 @@ aside{display:flex;flex-direction:column;gap:16px}
 <header>
   <svg width="26" height="30" viewBox="0 0 7 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="1" height="1" fill="#e7b43c"/><rect x="2" y="1" width="3" height="2" fill="#1e6b47"/><rect x="1" y="3" width="5" height="2" fill="#1e6b47"/><rect x="0" y="5" width="7" height="2" fill="#1e6b47"/><rect x="3" y="7" width="1" height="1" fill="#7a4a2a"/><rect x="2" y="2" width="1" height="1" fill="#c8283f"/><rect x="4" y="4" width="1" height="1" fill="#c8283f"/><rect x="1" y="6" width="1" height="1" fill="#e7b43c"/><rect x="5" y="6" width="1" height="1" fill="#c8283f"/></svg>
   <h1>Um Natal Perfeito</h1>
-  <span class="sub">Uma aventura do Maycon para a Cristiane</span>
+  <span class="sub">A história de amor de Maycon & Cristiane</span>
 </header>
 <main>
   <section>
@@ -109,7 +109,7 @@ aside{display:flex;flex-direction:column;gap:16px}
           <div class="toast" id="toast"></div>
           <div class="intro" id="intro">
             <h2>Um Natal Perfeito</h2>
-            <p>16 Natais juntos · 10 capítulos · 2 segredos de patinhas</p>
+            <p>16 Natais juntos · 10 capítulos</p>
             <button class="btn solid" id="startBtn">Começar</button>
           </div>
         </div>
@@ -192,7 +192,7 @@ const OK='#26202c';
 const NPCS={
   lucia:{name:'Dona Lúcia',x:738,y:114,ch:2,pal:{O:OK,h:'#5a3a2a',s:'#eec39a',e:'#2a1a14',r:'#c46a5a',v:'#a050b0',V:'#7a3a8a',k:'#3a2418'},
     rows:["....hhhh....","...hhhhhh...","..hhhhhhhh..","..hssssssh..","..ssessess..","..ssssssss..","..sssrrsss..","...ssssss...","..vvvvvvvv..",".vvvvvvvvvv.",".svVvvvvVvs.",".svvvvvvvvs.","..vvvvvvvv..","..vvvvvvvv..","...ss..ss...","...kk..kk..."],
-    lines:['Que alegria ter vocês aqui, Cris!','Fica mais um pouquinho, que ainda tem café passando.']},
+    lines:['Que alegria ter vocês aqui, Cris!','Fica mais um pouquinho, e depois vamo na Igreja!.']},
   barbara:{name:'Bárbara',x:788,y:114,ch:2,pal:{O:OK,h:'#f2d466',s:'#f4cba2',e:'#2a1a14',r:'#d0606e',w:'#40b080',W:'#2a8a60',d:'#3a5a9a',k:'#2a1a14'},
     rows:["...hhhhhh...","..hhhhhhhh..",".hhhhhhhhhh.",".hhsssssshh.",".hhsesseshh.",".hhsssssshh.",".hhssrrsshh.",".hhhsssshhh.",".hhwwwwwwhh.","..wwwwwwww..",".swwwwwwwws.",".sWwwwwwwWs.","..dddddddd..","..ddd..ddd..","..ddd..ddd..","..kkk..kkk.."],
     lines:['Cris! Bora conhecer Cachoeiro?','Depois me conta como ficou essa árvore!']},
@@ -213,7 +213,7 @@ const npcOn=n=>S.started&&(S.ch>=n.ch||S.final);
   matheus:{name:'Matheus',x:122,y:128,ch:9,rows:F,pal:{...sk,h:'#2a1a14',u:'#2f6fd1',U:'#1f4f9a',y:'#2f6fd1',d:'#26303a',k:'#1d1d1f'},lines:['Já pegou bolo? Corre, que o Pedro tá de olho!']},
   fernando2:{name:'Fernando',x:178,y:74,ch:9,rows:F,pal:NPCS.fernando.pal,lines:['Que festa, hein? O pai tá todo feliz.']},
   helena2:{name:'Helena',x:198,y:86,ch:9,kid:true,rows:H,pal:NPCS.helena.pal,lines:['Cris, vem pular na piscina comigo!']},
-  pedro:{name:'Pedro',x:226,y:72,ch:9,rows:B,pal:{...sk,h:'#1a1010',w:'#1d1d1f',W:'#c8283f',d:'#2b2f3a',k:'#1a1a1a'},lines:['E aí, tia Cris! Bota um rock nessa festa!','Aerosmith, claro!']},
+  pedro:{name:'Pedro',x:226,y:72,ch:9,rows:B,pal:{...sk,h:'#1a1010',w:'#1d1d1f',W:'#c8283f',d:'#2b2f3a',k:'#1a1a1a'},lines:['E aí, tia Cris! Bota um rock nessa festa!','Toca Pantera aí!, claro!']},
   tio:{name:'Tio',x:62,y:50,ch:9,rows:F,pal:{...sk,h:'#9a9a9a',u:'#3da068',U:'#2a7a4a',y:'#ffe066',d:'#6a5a4a',k:'#3a2418'},lines:['Cristiane! Quanto tempo! Você não muda nada.']},
   tia:{name:'Tia',x:104,y:50,ch:9,rows:L,pal:{...sk,h:'#b8b8b8',v:'#e7b43c',V:'#c08a1a',k:'#3a2418'},lines:['Ô, Cris, e o Maycon? Tá cuidando bem de você?']},
   tia2:{name:'Tia',x:180,y:130,ch:9,rows:L,pal:{...sk,h:'#5a3220',v:'#58a0f8',V:'#2f6fd1',k:'#3a2418'},lines:['Esse bolo tá uma delícia, viu? Pega um pedaço!']}
